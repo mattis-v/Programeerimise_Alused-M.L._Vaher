@@ -2,7 +2,7 @@ pixel = "O"
 space = "*"
 divider = "I"
 
-def treep(height,offset):
+def triangle(height,offset):
     for i in range(height):
         x = height-i-1
         y = 2*i+1
@@ -14,4 +14,4 @@ def treep(height,offset):
 height = 10
 offset = 2
 
-treep(height,offset)
+triangle(height,offset)

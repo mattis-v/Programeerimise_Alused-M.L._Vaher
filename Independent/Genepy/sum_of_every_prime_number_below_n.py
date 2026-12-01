@@ -1,8 +1,8 @@
 from math import ceil,sqrt
 
-def range_primes(start,stop):
+def sum_primes(n):
     lst=[]
-    for n in range(start,stop):
+    for n in range(1,n):
         if n == 2:
             print("added", n)
             lst.append(n)
@@ -14,11 +14,11 @@ def range_primes(start,stop):
                 if n % i == 0:
                     break
             if n % i != 0:
-                print("added", n)
+                #print("added", n)
                 lst.append(n)
                 continue
         elif n == 1 or n < 1:
             continue
-    print(*lst, sep=", ")
+    return sum(lst)
 
-range_primes(100000000,100500000)
+#print(sum_primes(79))

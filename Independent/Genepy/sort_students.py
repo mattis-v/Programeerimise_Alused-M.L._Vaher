@@ -10,5 +10,5 @@ def sort_by_name(my_class):
     return(my_class)
 
 
-print(sort_by_mark(my_class))
-print(sort_by_name(my_class))
+#print(sort_by_mark(my_class))
+#print(sort_by_name(my_class))

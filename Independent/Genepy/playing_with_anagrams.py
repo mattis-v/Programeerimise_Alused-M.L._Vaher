@@ -27,6 +27,6 @@ def is_anagram(left, right):
         return False
 
 
-print(is_anagram("sortie","rôties"))
+#print(is_anagram("sortie","rôties"))
 
-print(ord("-"))
+#print(ord("-"))

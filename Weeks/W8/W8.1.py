@@ -1,5 +1,5 @@
 pixel = "1"
-space = "0"
+space = " "
 
 def treep(bark,width,height,offset,trees):
     for i in range(height):
@@ -15,9 +15,9 @@ def treep(bark,width,height,offset,trees):
         print((space*x1+pixel*y1+space*z1)*trees)
 
         
-bark = 3
+bark = 2
 width = 1
-height = 10
+height = 5
 offset = 10
 trees = 2
 
