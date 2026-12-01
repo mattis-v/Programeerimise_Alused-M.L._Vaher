@@ -6,26 +6,37 @@
 
 nimi = input("Mis su nimi on? ")
 sünniaasta = int(input("Mis on sinu sünniaasta? "))
+
 print(f"Tere {nimi} aastast {sünniaasta}.")
+
 vanus = (2026 - int(sünniaasta))
 print(f"Te olete {vanus} aastat vana!")
 
-def kontrollitavvanus(vanuse_kontroll):
+#
+def kontrollitav_vanus(vanuse_kontroll):
     if 16 > vanuse_kontroll >= 14:
-        print("Tattnina")
+        return "Tattnina"
     if 18 > vanuse_kontroll >= 16:
-        print("Noor")
+        return "Noor"
     if 21 > vanuse_kontroll >= 18:
-        print("Täisealine")
+        return "Täisealine"
     if 24 > vanuse_kontroll >= 21:
-        print("Joodik")
+        return "Joodik"
     if 40 > vanuse_kontroll >= 24:
-        print("Sõitija")
+        return "Sõitija"
     if vanuse_kontroll >= 40:
-        print("Presidendi")
-kontrollitavvanus(vanus)
+        return "President"
+        
+print("Olete", kontrollitav_vanus(vanus))
 
-    vanused = {14: "süüdiv",
-               16: "KOV",
-               18: "RK", "EP" "ÕLU"
-               21: A-kat}
+
+vanused = {
+16: "Tattnina",
+18: "Noor",
+21: "Täisealine",
+24: "Joodik",
+30: "Sõitija",
+40: "President"
+}
+
+print(vanused.get(vanus))

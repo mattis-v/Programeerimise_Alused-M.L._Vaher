@@ -7,6 +7,7 @@ list2 = [21]
 list3 = [-21,-100,-69,-420,-67]
 list4 = []
 list5 = [-21,-100,69,420,67]
+list6 = [100,100]
 
 def second_largest_manual_sort(lst):
     # initial setpoint in negative infity for variables.
@@ -41,4 +42,6 @@ print("From list 3: ",second_largest_manual_sort(list3),"\n")
 
 print("From list 4: ",second_largest_manual_sort(list4),"\n")
 
-print("From list 4: ",second_largest_manual_sort(list5),"\n")
+print("From list 5: ",second_largest_manual_sort(list5),"\n")
+
+print("From list 6: ",second_largest_manual_sort(list6),"\n")

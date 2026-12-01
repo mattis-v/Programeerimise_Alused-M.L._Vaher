@@ -3,10 +3,11 @@ n = "\n"
 
 #1
 def csv_reader(fail):   
-    with open(fail, encoding="UTF-8") as fi:
+    with open(fail, encoding="utf-8") as fi:
         contents = csv.DictReader(fi, delimiter=";")
         for line in contents:
             yield line
+
 
 
 #2
@@ -87,3 +88,19 @@ def hind_km_uus(fail):
         summa += round(hind,2) * arv
         
     return(round(summa, 2))
+
+
+#8     
+def write_csv(uusfail, fail):
+    valjad = ["inventari_nr", "nimetus", "hind_km_ta", "hind_km_ga", "laoseis", "km_maar"]
+    with open(uusfail, "w", encoding="utf-8", newline="") as fi:
+        kirjutaja = csv.DictWriter(fi, valjad, delimiter=";")
+        kirjutaja.writerow({"inventari_nr":"inventari_nr","nimetus":"nimetus","hind_km_ta":"hind_km_ta","hind_km_ga":"hind_km_ga","laoseis":"laoseis","km_maar":"km_maar"})
+        
+        for line in csv_reader(fail):
+            km = float(line.get("km_maar"))
+            if km == 22.0:
+                km = 24.0
+            kmiga = round(float(line.get("hind_km_ta"))*(1+km/100), 2)
+            kirjutaja.writerow({"inventari_nr": line.get("inventari_nr"), "nimetus": line.get("nimetus"),"hind_km_ta": line.get("hind_km_ta"),"hind_km_ga": kmiga,"laoseis": line.get("laoseis"), "km_maar": km})
+            

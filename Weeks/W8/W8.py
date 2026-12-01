@@ -2,9 +2,9 @@ pixel = "A"
 space = " "
 
 def treep(bark,width,height,offset,trees):
-    for y in range(height):
-        print((space*(height-y-1)+pixel*(2*y+1*width)+space*(offset+height-y-1))*trees)
-    for x in range(bark):
+    for i in range(height):
+        print((space*(height-i-1)+pixel*(2*i+1*width)+space*(offset+height-i-1))*trees)
+    for n in range(bark):
         print((space*(height-bark-1)+pixel*(2*bark+1*width)+space*(offset+height-bark-1))*trees)
 
 bark = 1
